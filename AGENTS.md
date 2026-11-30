@@ -16,11 +16,11 @@ The rules a task needs are not repeated here. Load the skill for the work before
 | `cold-read`     | checking a skill you wrote or changed, before its PR                        |
 | `deslop`        | editing the prose of a skill you wrote or changed, before its PR            |
 
-repo-sync delivers each shared skill at the `zgeoff/skills` commit that `zgeoff/tools` pins, and overwrites a local edit. Never edit a shared skill here. Put a rule of this repo's own about code, tests, docs or CI in a `project-<name>` skill beside the shared skill on that topic. repo-sync copies no `design-docs` skill: before you write a design or a decision record, load [`design-docs`](https://github.com/zgeoff/skills/tree/main/skills/design-docs) from zgeoff/skills.
+Load each shared skill from your agent's own install. This repo keeps no copy of them. Put a rule of this repo's own about code, tests, docs or CI in a `project-<name>` skill in `.agents/skills/`. Before you write a design or a decision record, load the [`design-docs`](https://github.com/zgeoff/skills/tree/main/skills/design-docs) skill.
 
 When you write or edit a skill of this repo's own, which is a `project-<name>` skill or the `verify` skill and its references:
 
-1. Load the `skill-writing`, `cold-read` and `deslop` skills from `.agents/skills/`.
+1. Load the `skill-writing`, `cold-read` and `deslop` skills from your agent's own install.
 2. Do every step in the "Check it" section of the `skill-writing` skill. In its last step, tick the Deslop and Cold read lines of the PR template's `## Checks` section, each with the short hash of the commit you checked, and leave the chex line for CI.
 
 ## Repo structure
