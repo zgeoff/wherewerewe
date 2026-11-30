@@ -34,7 +34,7 @@ docs/           the docs index, the architecture docs, the design and the decisi
   architecture/ how the built system works, starting at overview.md
 scripts/        the repo's CI step scripts and the dead-code check
   verify/       the verify CLI and its registry, run as bun verify
-.agents/skills/ the skills repo-sync copies in
+.agents/skills/ this repo's own skills
 .github/        the pull request template and the workflows
 ```
 
