@@ -21,7 +21,7 @@ repo-sync delivers each shared skill at the `zgeoff/skills` commit that `zgeoff/
 When you write or edit a skill of this repo's own, which is a `project-<name>` skill or the `verify` skill and its references:
 
 1. Load the `skill-writing`, `cold-read` and `deslop` skills from `.agents/skills/`.
-2. Do every step in the "Check it" section of `.agents/skills/skill-writing/SKILL.md`. In its last step, tick the Deslop and Cold read lines of the PR template's `## Checks` section, each with the short hash of the commit you checked, and leave the chex line for CI.
+2. Do every step in the "Check it" section of the `skill-writing` skill. In its last step, tick the Deslop and Cold read lines of the PR template's `## Checks` section, each with the short hash of the commit you checked, and leave the chex line for CI.
 
 ## Repo structure
 
