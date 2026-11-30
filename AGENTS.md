@@ -4,7 +4,7 @@ This repo is wherewerewe, a command-line tool that one coding agent uses to keep
 
 ## Required reading
 
-The rules a task needs are not repeated here. Load the skill for the work before starting it. The skills are in `.agents/skills/`, and `.claude/skills` links to that folder.
+The rules a task needs are not repeated here. Load the skill for the work before starting it. The shared skills are in your agent's own install. This repo's own skills are in `.agents/skills/`, and `.claude/skills` links to that folder.
 
 | Skill           | Load before                                                                 |
 | --------------- | --------------------------------------------------------------------------- |
