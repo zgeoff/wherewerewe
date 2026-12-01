@@ -263,6 +263,7 @@ export function createVerifyRegistry(): Wringer {
       'scripts/verify-gate/**',
       'scripts/run-knip.sh',
       '.editorconfig',
+      '.formatignore',
       '.git{ignore,leaksignore}',
       '.oxlintrc.json',
       '.release-please-manifest.json',

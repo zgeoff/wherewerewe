@@ -26,6 +26,7 @@ pre-commit:
     - name: format-codemod
       glob: '*.{ts,tsx}'
       exclude:
+        - '.claude/hooks/**'
         - '**/dist/**'
         - '**/coverage/**'
         - '.worktrees/**'
