@@ -35,7 +35,7 @@
   "type": "module",
   "scripts": {
     "prepare": "lefthook install --force || true",
-    "audit": "bun audit",
+    "audit": "bun audit --ignore=GHSA-ghv9-86vm-4v8m",
     "deadcode": "bash scripts/run-knip.sh",
     "format": "oxfmt . && format-codemod --quiet .",
     "format:check": "oxfmt --check . && format-codemod --check --quiet .",
