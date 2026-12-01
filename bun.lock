@@ -54,7 +54,7 @@
     "@types/bun": "1.4.4",
     "@wringer/core": "0.4.1",
     "@wringer/gunshi": "0.3.10",
-    "@zgeoff/agent-hooks": "0.3.2",
+    "@zgeoff/agent-hooks": "0.3.11",
     "@zgeoff/bun-test-extended": "0.2.4",
     "@zgeoff/chex": "0.8.5",
     "@zgeoff/commitlint-config": "0.1.2",
@@ -408,7 +408,7 @@
 
     "@wringer/gunshi": ["@wringer/gunshi@0.3.10", "", { "dependencies": { "gunshi": "0.37.3", "tiny-invariant": "1.3.3", "ts-pattern": "5.9.2" }, "peerDependencies": { "@wringer/core": "0.4.1", "zod": "^4.0.0" }, "bin": { "wringer-gunshi": "src/wringer-gunshi.ts" } }, "sha512-FBboeyGr9AZ8D6xDVK0lCmOM9N34La3gMSBZUAlLBRLYdYJJLwUJaNpRjk4Ej6oJBnbAj4nIat8SwjZJTQrJnw=="],
 
-    "@zgeoff/agent-hooks": ["@zgeoff/agent-hooks@0.3.2", "", { "bin": { "agent-hooks": "dist/cli.js" } }, "sha512-9F7us6ipxUDEozm0RPGBWlbPVQpr8icqVX5zoZYuyrN1dxSy+NTge7zdUkDFHYVQ4RzHxoz+3kHj/YPZZJiewQ=="],
+    "@zgeoff/agent-hooks": ["@zgeoff/agent-hooks@0.3.11", "", { "bin": { "agent-hooks": "dist/cli.js" } }, "sha512-2lsVceV5v/SWvsxQTu62iQZ5a0yPwdZWd9eMBX4Fv4HBhpKO/tp/96LWFJB6m8fJTN1jnilnVA71/lt3Pwmr+A=="],
 
     "@zgeoff/bun-test-extended": ["@zgeoff/bun-test-extended@0.2.4", "", { "dependencies": { "jest-extended": "7.0.0", "jest-matcher-utils": "30.5.2" } }, "sha512-pjHhfUFSQVOG97CPobmUJ3v1xbigRe5DOD+7VDoe5IIYvAOMkctmkHznj4EKKnZSpQp0b3/jqvYuzIFrpeaZMw=="],
 
