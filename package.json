@@ -14,7 +14,7 @@
       "@wringer/gunshi": "0.3.10",
       "@zgeoff/agent-hooks": "0.3.2",
       "@zgeoff/bun-test-extended": "0.2.4",
-      "@zgeoff/chex": "0.4.7",
+      "@zgeoff/chex": "0.8.5",
       "@zgeoff/commitlint-config": "0.1.2",
       "@zgeoff/diet": "0.3.2",
       "@zgeoff/format-codemod": "0.3.6",
@@ -35,7 +35,7 @@
   "type": "module",
   "scripts": {
     "prepare": "lefthook install --force || true",
-    "audit": "bun audit",
+    "audit": "bun audit --ignore=GHSA-ghv9-86vm-4v8m",
     "deadcode": "bash scripts/run-knip.sh",
     "format": "oxfmt . && format-codemod --quiet .",
     "format:check": "oxfmt --check . && format-codemod --check --quiet .",

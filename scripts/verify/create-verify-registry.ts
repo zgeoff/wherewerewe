@@ -266,6 +266,7 @@ export function createVerifyRegistry(): Wringer {
       '.git{ignore,leaksignore}',
       '.oxlintrc.json',
       '.release-please-manifest.json',
+      'audit-ignores.json',
       'commitlint.config.js',
       'knip.json',
       'lefthook.yml',
