@@ -51,7 +51,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: zgeoff/tools/.github/workflows/release-please.yml@70a941042b1627330b66a15337e58ff6dfa4d2c7 # main
+    uses: zgeoff/tools/.github/workflows/release-please.yml@0fdda0a2bda6fc444cc2194e5b4420c90a23eb50 # main
     with:
       app-id: ${{ vars.RELEASE_APP_ID }}
       merge: false
@@ -148,6 +148,7 @@ jobs:
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
           owner: ${{ github.repository_owner }}
           repositories: ${{ vars.HOMEBREW_TAP }}
+          permission-contents: write
       - name: Update the Homebrew formula
         if: steps.tap-token.outputs.token != ''
         env:
