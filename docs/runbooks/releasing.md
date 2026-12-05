@@ -31,7 +31,7 @@ it gets no CI. The workflow uses a GitHub App token instead, and the same App wr
    `zgeoff/wherewerewe` and on the tap, `zgeoff/homebrew-tap`.
 3. Generate a private key, and add these to the repo settings:
    - the Actions variable `RELEASE_APP_ID`, set to the App's client ID;
-   - the Actions secret `RELEASE_APP_PRIVATE_KEY`, set to the `.pem` contents.
+   - the secret `RELEASE_APP_PRIVATE_KEY` in the `release` environment, set to the `.pem` contents.
 4. In the repo's Actions settings, allow GitHub Actions to create and approve pull requests.
 
 ### The Homebrew tap
